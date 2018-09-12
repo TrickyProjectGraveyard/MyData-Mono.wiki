@@ -50,6 +50,9 @@ These are variables the system can use for various reasons:
   - JavaScript's class style of working makes it safer though to make JSON exports assign "null" to these variables, which will happen unless you've set NoNull.
 - NoNull
   - If set to "YES" any 'null' exports will be ignored. Only a few exports (such a JSON) will require this variable to be set (Most exports don't need this. For example: Lua considers every non-existent field to be 'nil' so the entire export of those and extra config would be pretty useless there).
+- EOL
+  - By default MyData saves and exports all files in Unix format, meaning that only byte 0A will be used to end lines in the database and exported files. Some Windows text file editors are not compatible with the Unix format which can lead to very very funny results when you use these editors to view the code. If you set this variable to either "DOS" or "WINDOWS" MyData will write the bytes 0D 0A which is the Windows standard.
+  - Please note, if you use IDEs to view (or edit) these files (such as Eclipse, Geany, Atom, and many more) I wouldn't bother as regardless if you run Windows or a Unix based system, these editors will be able to handle this anyway. But if you are dealing with very (unsophisticated) tools (like notepad) this can be an issue.
 
 
 
