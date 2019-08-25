@@ -1,6 +1,6 @@
 # Duplicating a record
 
-Well, it odes what the name implies. It copies all data into a new record, all you have to do is click the button and enter the new record's name. Same requirements as for creating a new record will apply.
+Well, it does what the name implies. It copies all data into a new record, all you have to do is click the button and enter the new record's name. Same requirements as for creating a new record will apply.
 
 Allow me to explain why I implemented this record.
 
