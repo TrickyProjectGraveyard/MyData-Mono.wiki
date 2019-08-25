@@ -18,7 +18,7 @@ Also note that any line prefixed with a hashtag "#" will be ignored by MyData (w
 - [ALLOW]
   - Not present in the initial version of the Mono version of MyData (it is in BlitzMax), but once present it can disable/enable pages/fields under certain conditions
 - [RECORDS]
-  - This must ALWAYS come last, and you should NEVER add it yourself, now should you edit any data here when you are not sure of what you are doing. Each time MyData saves its data, it will ignore everything that comes prior to this line and remove everything that comes after it, so it can put in the current data.
+  - This must ALWAYS come last, and you should NEVER add it yourself, nor should you edit any data here when you are not sure of what you are doing. Each time MyData saves its data, it will ignore everything that comes prior to this line and remove everything that comes after it, so it can put in the current data.
   - I guess it goes without saying that adding comments with # in this section is also pretty senseless.
 
 Once you've set up your database's structure, you can start up MyData, load the database file, and see the results, and start entering the actual data.
